@@ -94,7 +94,7 @@ list, after a warning.
 ```sh
 cd daemon
 go test ./portscan/...                      # unit and differential tests
-./portscan/testdata/generate_corpus.sh      # 21 real nmap captures (needs nmap)
+./portscan/testdata/generate_corpus.sh      # 21 real nmap captures (needs nmap, tcpdump)
 ./portscan/testdata/run_live_test.sh        # a real scan, end to end
 ./portscan/testdata/run_nft_test.sh         # real nftables rules, in a namespace
 ./portscan/testdata/vm/run_vm_test.sh       # the eBPF path, in a throwaway VM
