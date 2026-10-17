@@ -1,0 +1,1 @@
+Port scan detection for OpenSnitch: see [Port Scan Detection](Port-Scan-Detection).
